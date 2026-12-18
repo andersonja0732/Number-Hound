@@ -16,7 +16,7 @@ This is the latest Number Hound HTML game packaged as a Progressive Web App (PWA
 Open once while online and allow the page to finish loading before trying offline mode. A GitHub Pages HTTPS URL is needed for service-worker offline caching; opening index.html directly from your downloads does not install the PWA.
 
 ## Updating
-Edit and commit `index.html` or other files. When updating, also change `number-hound-v1` to `number-hound-v2` (and so on) in `service-worker.js` to replace cached assets. Installed clients may need to close and reopen the app to receive updates.
+Edit and commit `index.html` or other files. When updating, also change `number-hound-v6` to `number-hound-v7` (and so on) in `service-worker.js` to replace cached assets. Installed clients may need to close and reopen the app to receive updates.
 
 ## Notes
 The standalone PWA does not report SCORM scores to Schoology. Use the existing SCORM ZIP for LMS score reporting. GitHub Pages is publicly accessible; do not include student information or secrets.
